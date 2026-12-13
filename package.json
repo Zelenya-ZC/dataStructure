@@ -1,0 +1,18 @@
+{
+  "name": "structure-notes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "check": "node scripts/check-site.mjs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "1.6.4",
+    "vue": "^3.5.13",
+    "markdown-it-mathjax3": "^4.3.2",
+    "typescript": "^5.8.3"
+  },
+  "license": "MIT"
+}
